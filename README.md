@@ -1,22 +1,87 @@
-# LeetCode
-My LeetCode solutions covering Data Structures and Algorithm
+# ⚡ Data Structures & Algorithms
 
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## String
-|  |
-| ------- |
-| [0022-generate-parentheses](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0022-generate-parentheses) |
-## Dynamic Programming
-|  |
-| ------- |
-| [0022-generate-parentheses](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0022-generate-parentheses) |
-## Backtracking
-|  |
-| ------- |
-| [0022-generate-parentheses](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0022-generate-parentheses) |
-## Bracket Sequences
-|  |
-| ------- |
-| [0022-generate-parentheses](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0022-generate-parentheses) |
-<!---LeetCode Topics End-->
+<p align="center">
+  <b>Consistency • Problem Solving • Growth</b>
+</p>
+
+Welcome to my **Data Structures and Algorithms** repository!
+
+This repository documents my journey of strengthening problem-solving skills, mastering fundamental concepts, and developing a deeper understanding of algorithms through consistent practice on LeetCode.
+
+## 🎯 Objectives
+
+- Build strong foundations in Data Structures and Algorithms.
+- Improve logical thinking and analytical skills.
+- Explore efficient approaches to computational problems.
+- Understand time and space complexity.
+- Develop consistency through daily problem-solving.
+- Track my progress and continuous improvement.
+
+## 📚 Topics Covered
+
+| Category | Focus Areas |
+|---|---|
+| Arrays | Traversal, Searching, Manipulation |
+| Strings | Pattern Matching, String Operations |
+| Linked Lists | Reversal, Traversal, Operations |
+| Stacks & Queues | Implementation, Applications |
+| Hashing | Hash Maps, Hash Sets |
+| Searching & Sorting | Search Techniques, Sorting Algorithms |
+| Recursion | Recursive Approaches, Backtracking |
+| Trees | Binary Trees, BST |
+| Graphs | Traversals, Graph Algorithms |
+| Dynamic Programming | Optimization, Memoization |
+| Greedy Algorithms | Optimization Strategies |
+
+## 📈 My Progress
+
+This repository will continuously evolve as I solve more problems and explore new concepts.
+
+- [ ] Beginner-level problems
+- [ ] Intermediate-level problems
+- [ ] Advanced-level problems
+- [ ] Core DSA concepts
+- [ ] Advanced problem-solving techniques
+
+## 🗂️ Repository Structure
+
+```text
+LeetCode/
+│
+├── Arrays/
+├── Strings/
+├── LinkedLists/
+├── Stacks/
+├── Queues/
+├── Trees/
+├── Graphs/
+├── DynamicProgramming/
+└── README.md
+```
+
+*The structure will evolve as my practice expands.*
+
+## 💡 My Approach
+
+For every problem, I aim to:
+
+1. Understand the problem statement.
+2. Identify possible approaches.
+3. Develop a logical solution.
+4. Analyze time and space complexity.
+5. Optimize wherever possible.
+6. Learn from mistakes and improve.
+
+## 🌱 The Journey
+
+I believe problem-solving is not about how many problems you solve, but how much you learn from each one.
+
+This repository represents my commitment to consistency, curiosity, and continuous improvement.
+
+**One problem at a time. One concept at a time. One step closer to mastery.**
+
+---
+
+<p align="center">
+  ⭐ <b>Learning. Practicing. Improving. Repeating.</b> ⭐
+</p>
