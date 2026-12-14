@@ -43,24 +43,6 @@ This repository will continuously evolve as I solve more problems and explore ne
 - [ ] Core DSA concepts
 - [ ] Advanced problem-solving techniques
 
-## 🗂️ Repository Structure
-
-```text
-LeetCode/
-│
-├── Arrays/
-├── Strings/
-├── LinkedLists/
-├── Stacks/
-├── Queues/
-├── Trees/
-├── Graphs/
-├── DynamicProgramming/
-└── README.md
-```
-
-*The structure will evolve as my practice expands.*
-
 ## 💡 My Approach
 
 For every problem, I aim to:
