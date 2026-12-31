@@ -74,6 +74,7 @@ This repository represents my commitment to consistency, curiosity, and continuo
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0141-linked-list-cycle](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0234-palindrome-linked-list) |
@@ -84,6 +85,7 @@ This repository represents my commitment to consistency, curiosity, and continuo
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0141-linked-list-cycle](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0876-middle-of-the-linked-list) |
@@ -100,5 +102,10 @@ This repository represents my commitment to consistency, curiosity, and continuo
 ## Hash Table
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
