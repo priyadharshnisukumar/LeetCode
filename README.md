@@ -111,9 +111,26 @@ This repository represents my commitment to consistency, curiosity, and continuo
 | [0141-linked-list-cycle](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0229-majority-element-ii](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0229-majority-element-ii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+## Array
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0229-majority-element-ii) |
+## Sorting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0229-majority-element-ii) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/priyadharshnisukumar/LeetCode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
